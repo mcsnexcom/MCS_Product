@@ -89,7 +89,6 @@
 
 | Date | Jetpack Version | SoM | Image Version | Kernel version | Release note | Default ship version |
 | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-| 2026/11/20 | 7.2.1 | AGX Orin 32G/64G | 5.3.1.0 | 6.8.12-1021-tegra | 1. Support ATC3750-6C 32G/64G series. | |
 | 2026-11-03 | 6.2.2 | AGX Orin 32G/64G | 4.3.4.0 | 5.15.185-tegra | 1. Fixed an issue where the 10G Ethernet LED indicator failed to illuminate. | |
 | 2026-09-18 | 6.2.2 | AGX Orin 32G/64G | 4.3.2.0 | 5.15.185-tegra | 1. Supported QCNCM865 Wi-Fi module. | |
 | 2026-09-08 | 7.2 | AGX Orin 32G/64G | 5.2.1.0 | 6.8.12-1021-tegra | 1. Support ATC3750-6C 32G/64G series. | |
@@ -116,7 +115,6 @@
 
 | Date | Jetpack Version | SoM | Image Version | Kernel version | Release note | Default ship version |
 | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-| 2026-11-20 | 7.2.1 | AGX Orin 32G/64G | 5.3.1.0 | 6.8.12-1021-tegra | 1. Support ATC3750-8M 32G/64G | |
 | 2026-11-3 | 6.2.2 | AGX Orin 32G/64G | 4.3.4.0 | 5.15.185-tegra | 1. Supported automatic Transmit/Receive (TX/RX) switching mode for RS485. <br> 2. Supported eight Owl or eight Hawk cameras. <br> 3. Supported Sensing SG8-OX08DC-5300-G2G camera. <br> 4. Updated Stereolabs driver to v1.4.3. | |
 | 2026-09-30 | 6.1 | AGX Orin 32G/64G | 4.1.11.0 | 5.15.148-tegra | 1. Added device alias for Leopard Imaging hawk IMU sensor. <br> 2. Added support for the Jetson Argus API getModuleSerialNumber() on Leopard Imaging Hawk and Owl cameras. <br>3. Set ATC3750-8M as the primary (default) boot configuration in extlinux.conf. <br> 4. Changed the default GMSL2 camera configuration to Leopard Imaging Hawk + Owl(Customized OS for Bonsai). | |
 | 2026-09-18 | 6.2.2 | AGX Orin 32G/64G | 4.3.2.0 | 5.15.185-tegra | 1. Supported QCNCM865 Wi-Fi module.<br>2. Fixed an issue where Sensing Cameras had no video output on ports 1, 2, 5, and 6.<br>3. Supported D3 Embedded Discovery PRO camera.| |
